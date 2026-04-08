@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Gasoleta</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+    :root {
+      --azul:        #0D3349;
+      --azul-medio:  #0A2B3C;
+      --verde:       #AACC00;
+      --teal:        #00ACC1;
+      --laranja:     #FF6B35;
+      --texto:       #e8f0f5;
+      --texto-muted: rgba(232, 240, 245, 0.5);
+      --borda:       rgba(255,255,255,0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--azul);
+      color: var(--texto);
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: var(--azul-medio);
+      border-bottom: 0.5px solid var(--borda);
+      padding: 32px 24px 28px;
+      text-align: center;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--verde);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--azul);
+      font-family: 'DM Mono', monospace;
+    }
+
+    .logo-name {
+      font-size: 28px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+
+    .logo-name span {
+      color: var(--verde);
+    }
+
+    .header-sub {
+      font-size: 13px;
+      color: var(--texto-muted);
+      margin-top: 4px;
+    }
+
+    /* Container */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* Data de atualização */
+    .updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(0, 172, 193, 0.1);
+      border: 0.5px solid rgba(0, 172, 193, 0.25);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      color: var(--teal);
+      margin-bottom: 40px;
+    }
+
+    .updated::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    /* Introdução */
+    .intro {
+      background: rgba(170, 204, 0, 0.06);
+      border: 0.5px solid rgba(170, 204, 0, 0.2);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+      font-size: 14px;
+      color: rgba(232, 240, 245, 0.8);
+      line-height: 1.7;
+    }
+
+    /* Seções */
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 0.5px solid var(--borda);
+    }
+
+    .section-number {
+      width: 28px;
+      height: 28px;
+      background: rgba(170, 204, 0, 0.12);
+      border: 0.5px solid rgba(170, 204, 0, 0.3);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--verde);
+      font-family: 'DM Mono', monospace;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.2px;
+    }
+
+    p {
+      font-size: 14px;
+      color: rgba(232, 240, 245, 0.75);
+      margin-bottom: 12px;
+      line-height: 1.8;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    /* Cards de dados */
+    .data-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .data-card {
+      background: rgba(255,255,255,0.04);
+      border: 0.5px solid var(--borda);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .data-card-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .data-card-icon.green  { background: rgba(170,204,0,0.12); }
+    .data-card-icon.teal   { background: rgba(0,172,193,0.12); }
+    .data-card-icon.orange { background: rgba(255,107,53,0.12); }
+    .data-card-icon.red    { background: rgba(255,80,80,0.1); }
+
+    .data-card-content h3 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+
+    .data-card-content p {
+      font-size: 12px;
+      color: var(--texto-muted);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* Tags */
+    .tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 500;
+      border-radius: 6px;
+      padding: 2px 7px;
+      margin-right: 4px;
+      margin-top: 4px;
+      font-family: 'DM Mono', monospace;
+    }
+
+    .tag.local    { background: rgba(170,204,0,0.12); color: var(--verde); border: 0.5px solid rgba(170,204,0,0.25); }
+    .tag.terceiro { background: rgba(0,172,193,0.12); color: var(--teal);  border: 0.5px solid rgba(0,172,193,0.25); }
+    .tag.nao      { background: rgba(255,80,80,0.08); color: #ff8080;      border: 0.5px solid rgba(255,80,80,0.2); }
+
+    /* Lista */
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    li {
+      font-size: 14px;
+      color: rgba(232, 240, 245, 0.75);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.6;
+    }
+
+    li::before {
+      content: '—';
+      color: var(--teal);
+      font-family: 'DM Mono', monospace;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Link */
+    a {
+      color: var(--teal);
+      text-decoration: none;
+      border-bottom: 0.5px solid rgba(0,172,193,0.3);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-color: var(--teal); }
+
+    /* Contato */
+    .contact-card {
+      background: var(--azul-medio);
+      border: 0.5px solid var(--borda);
+      border-radius: 16px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-avatar {
+      width: 44px;
+      height: 44px;
+      background: rgba(170,204,0,0.12);
+      border: 0.5px solid rgba(170,204,0,0.25);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .contact-info h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+
+    .contact-info p {
+      font-size: 13px;
+      color: var(--texto-muted);
+      margin: 0;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 0.5px solid var(--borda);
+      font-size: 12px;
+      color: var(--texto-muted);
+    }
+
+    footer span { color: var(--verde); }
+
+    @media (max-width: 480px) {
+      .logo-name { font-size: 22px; }
+      h2 { font-size: 15px; }
+      .container { padding: 32px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-area">
+      <div class="logo-icon">G</div>
+      <div class="logo-name">Gasol<span>eta</span></div>
+    </div>
+    <div class="header-sub">Gasolina ou Etanol? — Aplicativo Android</div>
+  </header>
+
+  <div class="container">
+
+    <div class="updated">Última atualização: abril de 2026</div>
+
+    <div class="intro">
+      Esta Política de Privacidade descreve como o aplicativo <strong>Gasoleta</strong> coleta, usa e protege as informações dos usuários. Ao utilizar o aplicativo, você concorda com os termos descritos neste documento.
+    </div>
+
+    <!-- 1. Responsável -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">01</div>
+        <h2>Responsável pelo Aplicativo</h2>
+      </div>
+      <p>O Gasoleta é desenvolvido e mantido por <strong>Roberto Pedro da Silva Junior</strong>, pessoa física, com sede em Goiânia — GO, Brasil.</p>
+      <p>Para dúvidas sobre esta política, entre em contato pelo e-mail indicado ao final deste documento.</p>
+    </div>
+
+    <!-- 2. Dados coletados -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">02</div>
+        <h2>Dados Coletados e Armazenados</h2>
+      </div>
+      <p>O Gasoleta armazena dados <strong>exclusivamente no dispositivo do usuário</strong>, sem transmissão para servidores externos. Os dados armazenados localmente são:</p>
+      <div class="data-grid">
+        <div class="data-card">
+          <div class="data-card-icon green">🚗</div>
+          <div class="data-card-content">
+            <h3>Cadastro de veículos</h3>
+            <p>Nome do veículo e dados de consumo (km/L) informados pelo próprio usuário.</p>
+            <span class="tag local">armazenamento local</span>
+          </div>
+        </div>
+        <div class="data-card">
+          <div class="data-card-icon green">⛽</div>
+          <div class="data-card-content">
+            <h3>Preços de combustível</h3>
+            <p>Últimos preços de etanol e gasolina digitados pelo usuário para facilitar consultas futuras.</p>
+            <span class="tag local">armazenamento local</span>
+          </div>
+        </div>
+        <div class="data-card">
+          <div class="data-card-icon green">📋</div>
+          <div class="data-card-content">
+            <h3>Histórico de consultas</h3>
+            <p>Registro das consultas realizadas (apenas para usuários Premium), contendo data, preços e recomendação.</p>
+            <span class="tag local">armazenamento local</span>
+            <span class="tag terceiro">somente premium</span>
+          </div>
+        </div>
+        <div class="data-card">
+          <div class="data-card-icon green">⭐</div>
+          <div class="data-card-content">
+            <h3>Status Premium</h3>
+            <p>Indicação de se o usuário realizou a compra para remoção de anúncios.</p>
+            <span class="tag local">armazenamento local</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Dados de terceiros -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">03</div>
+        <h2>Dados Coletados por Terceiros</h2>
+      </div>
+      <p>O aplicativo utiliza serviços de terceiros que podem coletar dados de forma independente, conforme suas próprias políticas de privacidade:</p>
+      <div class="data-grid">
+        <div class="data-card">
+          <div class="data-card-icon teal">📢</div>
+          <div class="data-card-content">
+            <h3>Google AdMob</h3>
+            <p>Exibe anúncios para usuários não Premium. Pode coletar identificadores de dispositivo e dados de uso para personalização de anúncios.</p>
+            <span class="tag terceiro">terceiro</span>
+            <br>
+            <a href="https://policies.google.com/privacy" target="_blank" style="font-size:11px">Política do Google →</a>
+          </div>
+        </div>
+        <div class="data-card">
+          <div class="data-card-icon teal">💳</div>
+          <div class="data-card-content">
+            <h3>Google Play Billing</h3>
+            <p>Processa a compra do plano Premium. Dados de pagamento são gerenciados exclusivamente pelo Google Play.</p>
+            <span class="tag terceiro">terceiro</span>
+            <br>
+            <a href="https://play.google.com/about/play-terms/" target="_blank" style="font-size:11px">Termos do Google Play →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. O que NÃO coletamos -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">04</div>
+        <h2>O que o Gasoleta NÃO Coleta</h2>
+      </div>
+      <p>O Gasoleta <strong>não coleta, não armazena e não transmite</strong> os seguintes dados:</p>
+      <ul>
+        <li>Nome, e-mail ou qualquer dado pessoal identificável</li>
+        <li>Localização geográfica (GPS)</li>
+        <li>Contatos do dispositivo</li>
+        <li>Fotos, câmera ou microfone</li>
+        <li>Dados de navegação ou comportamento fora do app</li>
+        <li>Informações financeiras ou bancárias</li>
+      </ul>
+    </div>
+
+    <!-- 5. Uso dos dados -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">05</div>
+        <h2>Finalidade do Uso dos Dados</h2>
+      </div>
+      <p>Os dados armazenados localmente têm como única finalidade melhorar a experiência do usuário no próprio aplicativo:</p>
+      <ul>
+        <li>Lembrar o veículo selecionado e os últimos preços consultados</li>
+        <li>Exibir o histórico de consultas para usuários Premium</li>
+        <li>Verificar o status de compra Premium para exibir ou ocultar anúncios</li>
+      </ul>
+    </div>
+
+    <!-- 6. Segurança -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">06</div>
+        <h2>Segurança dos Dados</h2>
+      </div>
+      <p>Todos os dados do Gasoleta são armazenados localmente no dispositivo do usuário, utilizando os mecanismos de segurança nativos do Android (SQLite e SharedPreferences).</p>
+      <p>O aplicativo não realiza transmissão de dados pessoais para servidores externos, eliminando riscos associados a interceptação de rede ou vazamentos em servidores de terceiros.</p>
+    </div>
+
+    <!-- 7. Direitos do usuário -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">07</div>
+        <h2>Direitos do Usuário</h2>
+      </div>
+      <p>Em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>, o usuário tem direito a:</p>
+      <ul>
+        <li>Acessar todos os dados armazenados pelo app (visíveis diretamente na interface)</li>
+        <li>Excluir seus dados a qualquer momento (desinstalando o aplicativo ou limpando os dados nas configurações do Android)</li>
+        <li>Solicitar esclarecimentos sobre o uso de seus dados pelo e-mail de contato</li>
+        <li>Revogar o consentimento para anúncios personalizados nas configurações do dispositivo</li>
+      </ul>
+    </div>
+
+    <!-- 8. Crianças -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">08</div>
+        <h2>Uso por Menores de Idade</h2>
+      </div>
+      <p>O Gasoleta é classificado para maiores de 3 anos na Google Play Store. O aplicativo não coleta intencionalmente dados de crianças menores de 13 anos. Caso identificado uso inadequado, entre em contato para que as medidas cabíveis sejam tomadas.</p>
+    </div>
+
+    <!-- 9. Alterações -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">09</div>
+        <h2>Alterações nesta Política</h2>
+      </div>
+      <p>Esta política pode ser atualizada periodicamente para refletir mudanças no aplicativo ou na legislação vigente. Recomendamos que o usuário revise este documento ocasionalmente.</p>
+      <p>Alterações significativas serão comunicadas por meio de atualização na Google Play Store.</p>
+    </div>
+
+    <!-- 10. Contato -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">10</div>
+        <h2>Contato</h2>
+      </div>
+      <p>Para dúvidas, solicitações ou reclamações relacionadas a esta Política de Privacidade:</p>
+      <div class="contact-card">
+        <div class="contact-avatar">✉️</div>
+        <div class="contact-info">
+          <h3>Roberto Pedro da Silva Junior</h3>
+          <p>Desenvolvedor do Gasoleta</p>
+          <p><a href="mailto:robertopedro.jr@gmail.com">robertopedro.jr@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 <span>Gasoleta</span> — Todos os direitos reservados. Goiânia — GO, Brasil.
+  </footer>
+
+</body>
+</html>

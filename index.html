@@ -329,7 +329,7 @@
 
   <div class="container">
 
-    <div class="updated">Última atualização: abril de 2026</div>
+    <div class="updated">Última atualização: dezembro de 2026</div>
 
     <div class="intro">
       Esta Política de Privacidade descreve como o aplicativo <strong>Gasoleta</strong> coleta, usa e protege as informações dos usuários. Ao utilizar o aplicativo, você concorda com os termos descritos neste documento.
@@ -351,7 +351,7 @@
         <div class="section-number">02</div>
         <h2>Dados Coletados e Armazenados</h2>
       </div>
-      <p>O Gasoleta armazena dados <strong>exclusivamente no dispositivo do usuário</strong>, sem transmissão para servidores externos. Os dados armazenados localmente são:</p>
+      <p>Os carros cadastrados, o consumo de cada um, os últimos preços informados, o histórico de consultas (Premium) e o status da compra Premium ficam salvos <strong>apenas no seu aparelho</strong>. Esses dados não são enviados para nenhum servidor. Os dados armazenados localmente são:</p>
       <div class="data-grid">
         <div class="data-card">
           <div class="data-card-icon green">🚗</div>
@@ -389,10 +389,38 @@
       </div>
     </div>
 
-    <!-- 3. Dados de terceiros -->
+    <!-- 3. Dados de uso e de falhas -->
     <div class="section">
       <div class="section-header">
         <div class="section-number">03</div>
+        <h2>Dados de Uso e de Falhas (Google Firebase)</h2>
+      </div>
+      <p>Para entender como o app é usado e corrigir erros, o Gasoleta usa dois serviços do Google:</p>
+      <div class="data-grid">
+        <div class="data-card">
+          <div class="data-card-icon orange">📊</div>
+          <div class="data-card-content">
+            <h3>Firebase Analytics</h3>
+            <p>Registra de forma anônima as ações feitas no app, como abrir uma tela, fazer um cálculo, cadastrar um carro, abrir a tela do Premium, compartilhar um resultado e o combustível recomendado. Também coleta dados técnicos, como modelo do aparelho, versão do Android, idioma, um identificador do app instalado, o identificador de publicidade do aparelho, a região aproximada (calculada a partir do endereço IP, sem GPS) e a compra do Premium (produto e preço).</p>
+            <span class="tag terceiro">enviado ao Google</span>
+          </div>
+        </div>
+        <div class="data-card">
+          <div class="data-card-icon orange">🛠️</div>
+          <div class="data-card-content">
+            <h3>Firebase Crashlytics</h3>
+            <p>Quando o app trava ou apresenta erro, envia um relatório com o modelo do aparelho, a versão do Android, a versão do app e o trecho do código onde o erro ocorreu.</p>
+            <span class="tag terceiro">enviado ao Google</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:16px">Esses dados não incluem seu nome, e-mail, localização por GPS, os preços que você digita nem os nomes dos seus carros. Eles são usados apenas para melhorar o app e corrigir falhas, não são vendidos e não são usados para publicidade. O Google processa esses dados em nome do Gasoleta, conforme a <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a> e os <a href="https://firebase.google.com/support/privacy" target="_blank">termos de privacidade do Firebase</a>. Os dados do Analytics são mantidos pelo prazo configurado no Google Analytics.</p>
+    </div>
+
+    <!-- 4. Dados de terceiros -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">04</div>
         <h2>Dados Coletados por Terceiros</h2>
       </div>
       <p>O aplicativo utiliza serviços de terceiros que podem coletar dados de forma independente, conforme suas próprias políticas de privacidade:</p>
@@ -401,7 +429,7 @@
           <div class="data-card-icon teal">📢</div>
           <div class="data-card-content">
             <h3>Google AdMob</h3>
-            <p>Exibe anúncios para usuários não Premium. Pode coletar identificadores de dispositivo e dados de uso para personalização de anúncios.</p>
+            <p>Exibe anúncios para quem não é Premium e pode coletar o identificador de publicidade do aparelho e dados de uso.</p>
             <span class="tag terceiro">terceiro</span>
             <br>
             <a href="https://policies.google.com/privacy" target="_blank" style="font-size:11px">Política do Google →</a>
@@ -417,88 +445,100 @@
             <a href="https://play.google.com/about/play-terms/" target="_blank" style="font-size:11px">Termos do Google Play →</a>
           </div>
         </div>
+        <div class="data-card">
+          <div class="data-card-icon teal">🔥</div>
+          <div class="data-card-content">
+            <h3>Google Firebase (Analytics e Crashlytics)</h3>
+            <p>Coleta dados de uso e relatórios de falhas, como descrito na seção 03.</p>
+            <span class="tag terceiro">terceiro</span>
+            <br>
+            <a href="https://firebase.google.com/support/privacy" target="_blank" style="font-size:11px">Privacidade do Firebase →</a>
+          </div>
+        </div>
       </div>
     </div>
 
-    <!-- 4. O que NÃO coletamos -->
+    <!-- 5. O que NÃO coletamos -->
     <div class="section">
       <div class="section-header">
-        <div class="section-number">04</div>
+        <div class="section-number">05</div>
         <h2>O que o Gasoleta NÃO Coleta</h2>
       </div>
       <p>O Gasoleta <strong>não coleta, não armazena e não transmite</strong> os seguintes dados:</p>
       <ul>
-        <li>Nome, e-mail ou qualquer dado pessoal identificável</li>
-        <li>Localização geográfica (GPS)</li>
+        <li>Nome ou e-mail</li>
+        <li>Localização por GPS</li>
         <li>Contatos do dispositivo</li>
         <li>Fotos, câmera ou microfone</li>
-        <li>Dados de navegação ou comportamento fora do app</li>
-        <li>Informações financeiras ou bancárias</li>
+        <li>Histórico de navegação ou comportamento fora do app</li>
+        <li>Dados bancários ou de cartão</li>
       </ul>
     </div>
 
-    <!-- 5. Uso dos dados -->
+    <!-- 6. Uso dos dados -->
     <div class="section">
       <div class="section-header">
-        <div class="section-number">05</div>
+        <div class="section-number">06</div>
         <h2>Finalidade do Uso dos Dados</h2>
       </div>
-      <p>Os dados armazenados localmente têm como única finalidade melhorar a experiência do usuário no próprio aplicativo:</p>
+      <p>Os dados são usados apenas para o funcionamento e a melhoria do próprio aplicativo:</p>
       <ul>
         <li>Lembrar o veículo selecionado e os últimos preços consultados</li>
         <li>Exibir o histórico de consultas para usuários Premium</li>
         <li>Verificar o status de compra Premium para exibir ou ocultar anúncios</li>
+        <li>Entender como o app é usado e corrigir falhas (Firebase Analytics e Crashlytics)</li>
       </ul>
     </div>
 
-    <!-- 6. Segurança -->
-    <div class="section">
-      <div class="section-header">
-        <div class="section-number">06</div>
-        <h2>Segurança dos Dados</h2>
-      </div>
-      <p>Todos os dados do Gasoleta são armazenados localmente no dispositivo do usuário, utilizando os mecanismos de segurança nativos do Android (SQLite e SharedPreferences).</p>
-      <p>O aplicativo não realiza transmissão de dados pessoais para servidores externos, eliminando riscos associados a interceptação de rede ou vazamentos em servidores de terceiros.</p>
-    </div>
-
-    <!-- 7. Direitos do usuário -->
+    <!-- 7. Segurança -->
     <div class="section">
       <div class="section-header">
         <div class="section-number">07</div>
+        <h2>Segurança dos Dados</h2>
+      </div>
+      <p>Os dados informados no app (carros, preços, histórico e status Premium) são armazenados localmente no dispositivo do usuário, utilizando os mecanismos de segurança nativos do Android (SQLite e SharedPreferences).</p>
+      <p>Os dados de uso e de falhas enviados ao Google Firebase são transmitidos de forma criptografada (HTTPS) e armazenados nos servidores do Google.</p>
+    </div>
+
+    <!-- 8. Direitos do usuário -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">08</div>
         <h2>Direitos do Usuário</h2>
       </div>
       <p>Em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>, o usuário tem direito a:</p>
       <ul>
         <li>Acessar todos os dados armazenados pelo app (visíveis diretamente na interface)</li>
-        <li>Excluir seus dados a qualquer momento (desinstalando o aplicativo ou limpando os dados nas configurações do Android)</li>
+        <li>Excluir os dados do aparelho a qualquer momento (desinstalando o aplicativo ou limpando os dados dele nas configurações do Android)</li>
+        <li>Pedir a exclusão dos dados de uso e de falhas já enviados, escrevendo para o e-mail de contato desta política</li>
         <li>Solicitar esclarecimentos sobre o uso de seus dados pelo e-mail de contato</li>
         <li>Revogar o consentimento para anúncios personalizados nas configurações do dispositivo</li>
       </ul>
     </div>
 
-    <!-- 8. Crianças -->
+    <!-- 9. Crianças -->
     <div class="section">
       <div class="section-header">
-        <div class="section-number">08</div>
+        <div class="section-number">09</div>
         <h2>Uso por Menores de Idade</h2>
       </div>
       <p>O Gasoleta é classificado para maiores de 3 anos na Google Play Store. O aplicativo não coleta intencionalmente dados de crianças menores de 13 anos. Caso identificado uso inadequado, entre em contato para que as medidas cabíveis sejam tomadas.</p>
     </div>
 
-    <!-- 9. Alterações -->
+    <!-- 10. Alterações -->
     <div class="section">
       <div class="section-header">
-        <div class="section-number">09</div>
+        <div class="section-number">10</div>
         <h2>Alterações nesta Política</h2>
       </div>
       <p>Esta política pode ser atualizada periodicamente para refletir mudanças no aplicativo ou na legislação vigente. Recomendamos que o usuário revise este documento ocasionalmente.</p>
       <p>Alterações significativas serão comunicadas por meio de atualização na Google Play Store.</p>
     </div>
 
-    <!-- 10. Contato -->
+    <!-- 11. Contato -->
     <div class="section">
       <div class="section-header">
-        <div class="section-number">10</div>
+        <div class="section-number">11</div>
         <h2>Contato</h2>
       </div>
       <p>Para dúvidas, solicitações ou reclamações relacionadas a esta Política de Privacidade:</p>

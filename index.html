@@ -414,7 +414,17 @@
           </div>
         </div>
       </div>
-      <p style="margin-top:16px">Esses dados não incluem seu nome, e-mail, localização por GPS, os preços que você digita nem os nomes dos seus carros. Eles são usados apenas para melhorar o app e corrigir falhas, não são vendidos e não são usados para publicidade. O Google processa esses dados em nome do Gasoleta, conforme a <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a> e os <a href="https://firebase.google.com/support/privacy" target="_blank">termos de privacidade do Firebase</a>. Os dados do Analytics são mantidos pelo prazo configurado no Google Analytics.</p>
+      <div class="data-grid" style="margin-top:16px">
+        <div class="data-card">
+          <div class="data-card-icon orange">📷</div>
+          <div class="data-card-content">
+            <h3>Leitura de preço por foto (Google Gemini)</h3>
+            <p>Só quando você toca em "Ler por foto" e tira ou escolhe uma foto, essa foto é enviada, de forma criptografada, ao Google Gemini (pelo Firebase AI Logic) para ler os preços de etanol e gasolina. O Gasoleta recebe de volta apenas os dois preços, preenche os campos e não guarda a foto. Para evitar uso indevido, o Firebase App Check confere se o pedido vem do app original instalado pela Google Play. Enquanto o Gasoleta usar o plano gratuito da API Gemini, o Google pode usar as fotos enviadas para melhorar os próprios produtos, e elas podem ser vistas por revisores humanos, conforme os <a href="https://ai.google.dev/gemini-api/terms" target="_blank">Termos Adicionais da API Gemini</a>. Por isso, fotografe apenas a placa ou a bomba do posto, sem pessoas, placas de carro ou documentos. O uso é opcional: você pode sempre digitar os preços.</p>
+            <span class="tag terceiro">enviado ao Google</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:16px">Os dados de uso e de falhas não incluem seu nome, e-mail, localização por GPS, os preços que você digita nem os nomes dos seus carros. Eles são usados apenas para melhorar o app e corrigir falhas, não são vendidos e não são usados para publicidade. O Google processa esses dados em nome do Gasoleta, conforme a <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a> e os <a href="https://firebase.google.com/support/privacy" target="_blank">termos de privacidade do Firebase</a>. Os dados do Analytics são mantidos pelo prazo configurado no Google Analytics.</p>
     </div>
 
     <!-- 4. Dados de terceiros -->
@@ -448,8 +458,8 @@
         <div class="data-card">
           <div class="data-card-icon teal">🔥</div>
           <div class="data-card-content">
-            <h3>Google Firebase (Analytics e Crashlytics)</h3>
-            <p>Coleta dados de uso e relatórios de falhas, como descrito na seção 03.</p>
+            <h3>Google Firebase (Analytics, Crashlytics, App Check e AI Logic)</h3>
+            <p>Coleta dados de uso e relatórios de falhas e, quando você usa a leitura por foto, processa a foto enviada, como descrito na seção 03.</p>
             <span class="tag terceiro">terceiro</span>
             <br>
             <a href="https://firebase.google.com/support/privacy" target="_blank" style="font-size:11px">Privacidade do Firebase →</a>
@@ -469,7 +479,8 @@
         <li>Nome ou e-mail</li>
         <li>Localização por GPS</li>
         <li>Contatos do dispositivo</li>
-        <li>Fotos, câmera ou microfone</li>
+        <li>Microfone</li>
+        <li>Fotos ou câmera, exceto a foto que você mesmo tira ou escolhe para a leitura de preço, que é enviada ao Google Gemini e não fica guardada no app (seção 03)</li>
         <li>Histórico de navegação ou comportamento fora do app</li>
         <li>Dados bancários ou de cartão</li>
       </ul>
@@ -487,6 +498,7 @@
         <li>Exibir o histórico de consultas para usuários Premium</li>
         <li>Verificar o status de compra Premium para exibir ou ocultar anúncios</li>
         <li>Entender como o app é usado e corrigir falhas (Firebase Analytics e Crashlytics)</li>
+        <li>Ler os preços de uma foto do posto, quando você pede (Google Gemini)</li>
       </ul>
     </div>
 
@@ -497,7 +509,7 @@
         <h2>Segurança dos Dados</h2>
       </div>
       <p>Os dados informados no app (carros, preços, histórico e status Premium) são armazenados localmente no dispositivo do usuário, utilizando os mecanismos de segurança nativos do Android (SQLite e SharedPreferences).</p>
-      <p>Os dados de uso e de falhas enviados ao Google Firebase são transmitidos de forma criptografada (HTTPS) e armazenados nos servidores do Google.</p>
+      <p>Os dados de uso e de falhas e as fotos da leitura de preço enviados ao Google são transmitidos de forma criptografada (HTTPS) e armazenados nos servidores do Google.</p>
     </div>
 
     <!-- 8. Direitos do usuário -->

@@ -413,6 +413,14 @@
             <span class="tag terceiro">enviado ao Google</span>
           </div>
         </div>
+        <div class="data-card">
+          <div class="data-card-icon orange">✨</div>
+          <div class="data-card-content">
+            <h3>Estimativa de consumo por IA (Google Gemini)</h3>
+            <p>Só quando você toca em "Estimar com IA" no cadastro do carro, a marca, o modelo, o ano, a versão e o motor que você informou são enviados, de forma criptografada, ao Google Gemini (pelo Firebase AI Logic) para estimar o consumo com etanol e gasolina. Nenhum dado pessoal é enviado, e o Gasoleta recebe de volta apenas os números de consumo. O pedido também passa pelo Firebase App Check. Enquanto o Gasoleta usar o plano gratuito da API Gemini, o Google pode usar esses textos para melhorar os próprios produtos, conforme os <a href="https://ai.google.dev/gemini-api/terms" target="_blank">Termos Adicionais da API Gemini</a>. O uso é opcional: você pode sempre digitar o consumo.</p>
+            <span class="tag terceiro">enviado ao Google</span>
+          </div>
+        </div>
       </div>
       <div class="data-grid" style="margin-top:16px">
         <div class="data-card">
@@ -459,7 +467,7 @@
           <div class="data-card-icon teal">🔥</div>
           <div class="data-card-content">
             <h3>Google Firebase (Analytics, Crashlytics, App Check e AI Logic)</h3>
-            <p>Coleta dados de uso e relatórios de falhas e, quando você usa a leitura por foto, processa a foto enviada, como descrito na seção 03.</p>
+            <p>Coleta dados de uso e relatórios de falhas e, quando você usa a leitura por foto, processa a foto enviada e, quando você usa a estimativa de consumo, os dados do carro informados, como descrito na seção 03.</p>
             <span class="tag terceiro">terceiro</span>
             <br>
             <a href="https://firebase.google.com/support/privacy" target="_blank" style="font-size:11px">Privacidade do Firebase →</a>
@@ -509,7 +517,7 @@
         <h2>Segurança dos Dados</h2>
       </div>
       <p>Os dados informados no app (carros, preços, histórico e status Premium) são armazenados localmente no dispositivo do usuário, utilizando os mecanismos de segurança nativos do Android (SQLite e SharedPreferences).</p>
-      <p>Os dados de uso e de falhas e as fotos da leitura de preço enviados ao Google são transmitidos de forma criptografada (HTTPS) e armazenados nos servidores do Google.</p>
+      <p>Os dados de uso e de falhas as fotos da leitura de preço e os dados do carro da estimativa de consumo enviados ao Google são transmitidos de forma criptografada (HTTPS) e armazenados nos servidores do Google.</p>
     </div>
 
     <!-- 8. Direitos do usuário -->
